@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+offline_chat/__init__.py
+offline_chat/chatbot.py
+offline_chat/cli.py
+offline_chat/config.py
+offline_chat/downloader.py
+offline_chat/history.py
+offline_chat_cli.egg-info/PKG-INFO
+offline_chat_cli.egg-info/SOURCES.txt
+offline_chat_cli.egg-info/dependency_links.txt
+offline_chat_cli.egg-info/entry_points.txt
+offline_chat_cli.egg-info/requires.txt
+offline_chat_cli.egg-info/top_level.txt

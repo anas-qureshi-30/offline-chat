@@ -103,3 +103,4 @@ pip uninstall offline-chat-cli
 rm -rf ~/.offline_chat   # optional: remove cached models/history
 ```
 # offline-chat
+# offline-chat-cli
